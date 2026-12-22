@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header .nav{
+    height:80px ;
+    width: 100%;
+    border:3px solid black;
+    justify-content: space-evenly;
+}
+.nav img{
+    height:65px;
+    width: 220px;
+}
+.nav-links{
+    align-items: center;
+    
+}
