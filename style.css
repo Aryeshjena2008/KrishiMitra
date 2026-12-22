@@ -1,18 +1,39 @@
-*{
-    margin: 0px;
-    padding: 0px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-header .nav{
-    height:80px ;
+
+.nav {
+    height: 80px;
     width: 100%;
-    border:3px solid black;
-    justify-content: space-evenly;
-}
-.nav img{
-    height:65px;
-    width: 220px;
-}
-.nav-links{
+    display: flex;
     align-items: center;
-    
+    padding: 0 25px;
+    position: relative;
+}
+
+.nav img {
+    height: 55px;
+    width: 220px;
+    object-fit: contain;
+}
+
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    list-style: none;
+}
+
+.nav-links li {
+    cursor: pointer;
+    text-decoration: green underline;
 }
